@@ -1,0 +1,14 @@
+[tool.poetry]
+name = "africa-nations-league"
+version = "0.1.0"
+description = "A simulation of the Africa Nations League tournament."
+authors = ["Your Name <youremail@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+random = "*"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
